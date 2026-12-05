@@ -1,0 +1,178 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2108935369194717302",
+    "created_at": "2026-10-11T12:36:50.000Z",
+    "display_text_range": [
+      17,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T13:36:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109261943681003526"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1402959355918512128",
+          "start": 0,
+          "username": "7g84iKiituYT528"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109261943681003526",
+    "in_reply_to_user_id": "1402959355918512128",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109224216151396355",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@7g84iKiituYT528 嘿嘿谢谢呀"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2109224216151396355].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2109224216151396355",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2109224216151396355"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2108935369194717302",
+        "created_at": "2026-10-11T12:36:50.000Z",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T13:36:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109261943681003526"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1402959355918512128",
+              "start": 0,
+              "username": "7g84iKiituYT528"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109261943681003526",
+        "in_reply_to_user_id": "1402959355918512128",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109224216151396355",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@7g84iKiituYT528 嘿嘿谢谢呀"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "我叫七七/互fo/漏fo可以私我\n穿孔/od/自伤会标预警\n不收门槛/不线下/不卖/随缘交友\n八号后恢复南京fomoxyz每日挂壁",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2109261943681003526",
+        "name": "下水道",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1791623042",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104216495492681728/EGXf1JbT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1150,
+          "following_count": 744,
+          "like_count": 3872,
+          "listed_count": 0,
+          "media_count": 157,
+          "tweet_count": 2230
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-10T12:02:40.000Z",
+        "description": "",
+        "id": "1402959355918512128",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2104163991513956658",
+        "name": "无聊",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1713783275939102720/P37c49Gd_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 123,
+          "like_count": 327,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 117
+        },
+        "url": "",
+        "username": "7g84iKiituYT528",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

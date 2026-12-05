@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111138498472554496",
+        "3_2111138498464137216"
+      ]
+    },
+    "author_id": "1957509667787325440",
+    "conversation_id": "2111138512733082087",
+    "created_at": "2026-10-16T16:53:39.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T17:53:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111138512733082087"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/w4oLEQONSx",
+          "end": 27,
+          "expanded_url": "https://x.com/_yuki_owo/status/2111138512733082087/photo/1",
+          "media_key": "3_2111138498472554496",
+          "start": 4,
+          "url": "https://t.co/w4oLEQONSx"
+        },
+        {
+          "display_url": "pic.x.com/w4oLEQONSx",
+          "end": 27,
+          "expanded_url": "https://x.com/_yuki_owo/status/2111138512733082087/photo/1",
+          "media_key": "3_2111138498464137216",
+          "start": 4,
+          "url": "https://t.co/w4oLEQONSx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111138512733082087",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111138498472554496"
+      },
+      {
+        "media_key": "3_2111138498464137216"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "进狱系 https://t.co/w4oLEQONSx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111138498472554496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUxFR3EbsAAq1A3.jpg",
+        "width": 1152
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111138498464137216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUxFR3CbQAAVAMb.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111138498472554496",
+            "3_2111138498464137216"
+          ]
+        },
+        "author_id": "1957509667787325440",
+        "conversation_id": "2111138512733082087",
+        "created_at": "2026-10-16T16:53:39.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T17:53:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111138512733082087"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/w4oLEQONSx",
+              "end": 27,
+              "expanded_url": "https://x.com/_yuki_owo/status/2111138512733082087/photo/1",
+              "media_key": "3_2111138498472554496",
+              "start": 4,
+              "url": "https://t.co/w4oLEQONSx"
+            },
+            {
+              "display_url": "pic.x.com/w4oLEQONSx",
+              "end": 27,
+              "expanded_url": "https://x.com/_yuki_owo/status/2111138512733082087/photo/1",
+              "media_key": "3_2111138498464137216",
+              "start": 4,
+              "url": "https://t.co/w4oLEQONSx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111138512733082087",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111138498472554496"
+          },
+          {
+            "media_key": "3_2111138498464137216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "进狱系 https://t.co/w4oLEQONSx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "我叫七七/互fo/漏fo可以私我\n穿孔/od/自伤会标预警\n不收门槛/不线下/不卖/随缘交友\n八号后恢复南京fomoxyz每日挂壁",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2111138512733082087",
+        "name": "下水道",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1791623042",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110080029652869120/wvllfToq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1152,
+          "following_count": 747,
+          "like_count": 3869,
+          "listed_count": 0,
+          "media_count": 165,
+          "tweet_count": 2243
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

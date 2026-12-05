@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121512499636064256"
+      ],
+      "media_source_tweet_id": [
+        "2121512515163353136"
+      ]
+    },
+    "author_id": "1957509667787325440",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2121645465548787867",
+    "created_at": "2026-11-14T16:44:31.000Z",
+    "display_text_range": [
+      0,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T17:44:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121645465548787867"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1639338033488232448",
+          "start": 3,
+          "username": "nnuf22"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/YlXKfJXlVG",
+          "end": 35,
+          "expanded_url": "https://x.com/nnuf22/status/2121512515163353136/video/1",
+          "media_key": "13_2121512499636064256",
+          "start": 12,
+          "url": "https://t.co/YlXKfJXlVG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121645465548787867",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2121512499636064256"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 122
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121512515163353136",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nnuf22: https://t.co/YlXKfJXlVG"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 3928,
+        "height": 720,
+        "media_key": "13_2121512499636064256",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121512499636064256/img/xKDfmc4NFmjXBnCY.jpg",
+        "public_metrics": {
+          "view_count": 4170
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121512499636064256/vid/avc1/446x270/Lq2k6yNcETcX71VR.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121512499636064256/vid/avc1/594x360/xA1kim68mfEADOS6.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121512499636064256/vid/avc1/1190x720/8PB_3rns-sGPDbb9.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121512499636064256/pl/VKMyBefPYRaHNHav.m3u8"
+          }
+        ],
+        "width": 1190
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121512499636064256"
+          ],
+          "media_source_tweet_id": [
+            "2121512515163353136"
+          ]
+        },
+        "author_id": "1957509667787325440",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121645465548787867",
+        "created_at": "2026-11-14T16:44:31.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T17:44:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121645465548787867"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1639338033488232448",
+              "start": 3,
+              "username": "nnuf22"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YlXKfJXlVG",
+              "end": 35,
+              "expanded_url": "https://x.com/nnuf22/status/2121512515163353136/video/1",
+              "media_key": "13_2121512499636064256",
+              "start": 12,
+              "url": "https://t.co/YlXKfJXlVG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121645465548787867",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2121512499636064256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 122
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121512515163353136",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nnuf22: https://t.co/YlXKfJXlVG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121512499636064256"
+          ]
+        },
+        "author_id": "1639338033488232448",
+        "conversation_id": "2121512515163353136",
+        "created_at": "2026-11-14T07:56:14.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T08:56:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121512515163353136"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YlXKfJXlVG",
+              "end": 23,
+              "expanded_url": "https://x.com/nnuf22/status/2121512515163353136/video/1",
+              "media_key": "13_2121512499636064256",
+              "start": 0,
+              "url": "https://t.co/YlXKfJXlVG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121512515163353136",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2121512499636064256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 112,
+          "impression_count": 13819,
+          "like_count": 876,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 122
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/YlXKfJXlVG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "我叫七七/互fo/漏fo可以私我\n亚文化/穿孔/od/自伤 会标预警\n双相/我有多重人格（？）\n好友位52纯绿聊天开朋友圈\npr80南京摆摊在售",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2121645465548787867",
+        "name": "下水道",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121631162275913728/9KXbV-Hl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1152,
+          "following_count": 744,
+          "like_count": 3858,
+          "listed_count": 0,
+          "media_count": 181,
+          "tweet_count": 2279
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-24T18:47:07.000Z",
+        "description": "🎗🛝@swimminn_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 2,
+                "username": "swimminn_"
+              }
+            ]
+          }
+        },
+        "id": "1639338033488232448",
+        "is_identity_verified": false,
+        "location": "No unauthorized use",
+        "most_recent_tweet_id": "2121512515163353136",
+        "name": "#6",
+        "pinned_tweet_id": "2013159836477997178",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1639338033488232448/1743604730",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1883050352611860480/qpOPAfw-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17916,
+          "following_count": 403,
+          "like_count": 28475,
+          "listed_count": 150,
+          "media_count": 486,
+          "tweet_count": 525
+        },
+        "url": "",
+        "username": "nnuf22",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

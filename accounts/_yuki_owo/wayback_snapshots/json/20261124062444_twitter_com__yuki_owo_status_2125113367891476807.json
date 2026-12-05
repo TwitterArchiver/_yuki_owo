@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125113350510215168"
+      ]
+    },
+    "author_id": "1957509667787325440",
+    "conversation_id": "2125113367891476807",
+    "created_at": "2026-11-24T06:24:44.000Z",
+    "display_text_range": [
+      0,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T07:24:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125113367891476807"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 29,
+          "id": "1738982384929013760",
+          "start": 13,
+          "username": "Strawberryou206"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Fz4Tr1rA39",
+          "end": 53,
+          "expanded_url": "https://x.com/_yuki_owo/status/2125113367891476807/photo/1",
+          "media_key": "3_2125113350510215168",
+          "start": 30,
+          "url": "https://t.co/Fz4Tr1rA39"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125113367891476807",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125113350510215168"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "*♡ずっとずっと一緒♡*\n@Strawberryou206 https://t.co/Fz4Tr1rA39"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1710,
+        "media_key": "3_2125113350510215168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX3rVTyaAAASI0u.jpg",
+        "width": 1282
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125113350510215168"
+          ]
+        },
+        "author_id": "1957509667787325440",
+        "conversation_id": "2125113367891476807",
+        "created_at": "2026-11-24T06:24:44.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T07:24:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125113367891476807"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 29,
+              "id": "1738982384929013760",
+              "start": 13,
+              "username": "Strawberryou206"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Fz4Tr1rA39",
+              "end": 53,
+              "expanded_url": "https://x.com/_yuki_owo/status/2125113367891476807/photo/1",
+              "media_key": "3_2125113350510215168",
+              "start": 30,
+              "url": "https://t.co/Fz4Tr1rA39"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125113367891476807",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125113350510215168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "*♡ずっとずっと一緒♡*\n@Strawberryou206 https://t.co/Fz4Tr1rA39"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "我叫七七/互fo/漏fo可以私我\n亚文化/穿孔/od/自伤 会标预警\n双相/死人/多意识体\n好友位52纯绿聊天开朋友圈",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2125113367891476807",
+        "name": "下水道",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1153,
+          "following_count": 738,
+          "like_count": 3863,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 2302
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-24T17:58:25.000Z",
+        "description": "？/？/kana\n🇩🇪🇫🇷🇭🇰混血\n稱呼隨意 \n⚠️ Bipolar Pansexual Overdose\n中文/英文/法文👌\n我希望每一個人都能在藥物中得到幸福。",
+        "id": "1738982384929013760",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2082567698433655238",
+        "name": "おやすみいちご祐",
+        "pinned_tweet_id": "2061966057061921277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1738982384929013760/1780438106",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082569777415933952/qW1UAKJ3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 83,
+          "like_count": 211,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 477
+        },
+        "url": "",
+        "username": "Strawberryou206",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

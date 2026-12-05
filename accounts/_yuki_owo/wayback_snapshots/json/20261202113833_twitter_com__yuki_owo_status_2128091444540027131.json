@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2127974072420303036",
+    "created_at": "2026-12-02T11:38:33.000Z",
+    "display_text_range": [
+      12,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T12:38:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128091444540027131"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1510813955131944967",
+          "start": 0,
+          "username": "SirR3dIEir"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128091444540027131",
+    "in_reply_to_user_id": "1510813955131944967",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127987444960104803",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SirR3dIEir 😋❤️🫶🏻"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2127974072420303036",
+        "created_at": "2026-12-02T11:38:33.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T12:38:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128091444540027131"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1510813955131944967",
+              "start": 0,
+              "username": "SirR3dIEir"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128091444540027131",
+        "in_reply_to_user_id": "1510813955131944967",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127987444960104803",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SirR3dIEir 😋❤️🫶🏻"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1510813955131944967",
+        "conversation_id": "2127974072420303036",
+        "created_at": "2026-12-02T04:45:17.000Z",
+        "display_text_range": [
+          11,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T05:45:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127987444960104803"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1957509667787325440",
+              "start": 0,
+              "username": "_yuki_owo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127987444960104803",
+        "in_reply_to_user_id": "1957509667787325440",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127974072420303036",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_yuki_owo A widow or a bride 👰 🕷️ 🖤"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "可以叫我七七\n双相/OD/穿孔/多意识体/同类互fo\n漏fo私我",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2128091444540027131",
+        "name": "一千零一次你慘死在我夢里",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1189,
+          "following_count": 750,
+          "like_count": 3875,
+          "listed_count": 0,
+          "media_count": 198,
+          "tweet_count": 2354
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-04T02:58:22.000Z",
+        "description": "𐕣 Slatt. love playing Call of Duty. that yt a side channel a lil sum mainly a Carti GLazzer. https://t.co/DUYBKhFOLy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "Instagram.com/Sir.R3dIEir__",
+                "end": 116,
+                "expanded_url": "http://Instagram.com/Sir.R3dIEir__",
+                "start": 93,
+                "url": "https://t.co/DUYBKhFOLy"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@Kamigamer70",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@Kamigamer70",
+                "start": 0,
+                "url": "https://t.co/ZtUXu7p6C3"
+              }
+            ]
+          }
+        },
+        "id": "1510813955131944967",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128090690278314190",
+        "name": "Sir.R3dIEir",
+        "pinned_tweet_id": "1988153304942342166",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1510813955131944967/1663169455",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741602531514499072/1k0rkGyu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50,
+          "following_count": 110,
+          "like_count": 18137,
+          "listed_count": 0,
+          "media_count": 104,
+          "tweet_count": 1321
+        },
+        "url": "https://t.co/ZtUXu7p6C3",
+        "username": "SirR3dIEir",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

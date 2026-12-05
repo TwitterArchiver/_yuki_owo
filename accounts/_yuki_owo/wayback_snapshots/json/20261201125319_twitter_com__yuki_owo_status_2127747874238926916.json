@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2127747874238926916",
+    "created_at": "2026-12-01T12:53:19.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T13:53:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127747874238926916"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2125891211542294528",
+          "start": 3,
+          "username": "LindllHalcv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127747874238926916",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 63
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127591391748604310",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LindllHalcv: 这是一个若酱200粉fo的抽奖帖！😽😽不知道为什么前阵子发了两个药物报告一下就涨了好多fo……🥺由于若酱是个若智不会邮快递什么的，这个粉fo就抽一点rmb请大家吃好吃的喵😼🍬\n关赞评转参与！\n一等奖:52cny✖️1\n二等奖:25cny✖️1…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2127747874238926916",
+        "created_at": "2026-12-01T12:53:19.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T13:53:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127747874238926916"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2125891211542294528",
+              "start": 3,
+              "username": "LindllHalcv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127747874238926916",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 63
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127591391748604310",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LindllHalcv: 这是一个若酱200粉fo的抽奖帖！😽😽不知道为什么前阵子发了两个药物报告一下就涨了好多fo……🥺由于若酱是个若智不会邮快递什么的，这个粉fo就抽一点rmb请大家吃好吃的喵😼🍬\n关赞评转参与！\n一等奖:52cny✖️1\n二等奖:25cny✖️1…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2125891211542294528",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2127591391748604310",
+        "created_at": "2026-12-01T02:31:31.000Z",
+        "display_text_range": [
+          0,
+          169
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T03:31:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127591391748604310"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127591391748604310",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 3652,
+          "like_count": 76,
+          "quote_count": 1,
+          "reply_count": 68,
+          "retweet_count": 63
+        },
+        "reply_settings": "everyone",
+        "text": "这是一个若酱200粉fo的抽奖帖！😽😽不知道为什么前阵子发了两个药物报告一下就涨了好多fo……🥺由于若酱是个若智不会邮快递什么的，这个粉fo就抽一点rmb请大家吃好吃的喵😼🍬\n关赞评转参与！\n一等奖:52cny✖️1\n二等奖:25cny✖️1\n三等奖:13.14cny✖️1\n这周天12.6中午12:00用grok开奖！期待大家参与喵😻😻"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "可以叫我七七\n双相/OD/穿孔/多意识体/同类互fo\n漏fo私我",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2127747874238926916",
+        "name": "一千零一次你慘死在我夢里",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1191,
+          "following_count": 751,
+          "like_count": 3873,
+          "listed_count": 0,
+          "media_count": 197,
+          "tweet_count": 2348
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-26T09:57:35.000Z",
+        "description": "claude免费用户\n已有gpt plus、gemini pro订阅",
+        "id": "2125891211542294528",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2127591588402741425",
+        "name": "Lindell Hale🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2125891211542294528/1795687364",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125892058636570624/8-ZjFDrW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 189,
+          "following_count": 188,
+          "like_count": 17,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 59
+        },
+        "url": "",
+        "username": "LindllHalcv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2124910679060853076",
+    "created_at": "2026-11-23T16:59:19.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T17:59:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124910679060853076"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2053116713692966913",
+          "start": 3,
+          "username": "FREUNDIS4021"
+        }
+      ],
+      "urls": [
+        {
+          "description": "Practices: Breathing techniques ⋅ Fasting ⋅ Meditation ⋅ Sensory deprivation ⋅ Sleep deprivation ⋅ Tulpa Tools: Meditation frequency ⋅ Psychedelic art ⋅ Shulgin Rating Scale ⋅ Vibes (Good vibes ⋅ Trippy vibes ⋅ Bad vibes)",
+          "display_url": "m.psychonautwiki.org/wiki/Main_Page",
+          "end": 59,
+          "expanded_url": "https://m.psychonautwiki.org/wiki/Main_Page",
+          "start": 36,
+          "status": 200,
+          "title": "PsychonautWiki",
+          "unwound_url": "https://m.psychonautwiki.org/wiki/Main_Page",
+          "url": "https://t.co/TuLOFV2dII"
+        },
+        {
+          "description": "bluelight.org is a community-driven platform that provides relevant information and dialogue about drug use and harm reduction.",
+          "display_url": "bluelight.org",
+          "end": 92,
+          "expanded_url": "https://bluelight.org/",
+          "images": [
+            {
+              "height": 960,
+              "url": "https://pbs.twimg.com/news_img/2123925614700662784/ygNueBn-?format=jpg&name=orig",
+              "width": 960
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2123925614700662784/ygNueBn-?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 69,
+          "status": 200,
+          "title": "bluelight.org - A safe and credible community for harm reduction",
+          "unwound_url": "https://bluelight.org/",
+          "url": "https://t.co/jRHHOTrI7R"
+        },
+        {
+          "display_url": "t.co/9z",
+          "end": 139,
+          "start": 124,
+          "url": "https://t.co/9z"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124910679060853076",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124824783640768843",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @FREUNDIS4021: 推荐一些网站\n精神活性物质wiki：https://t.co/TuLOFV2dII\n最大毒品讨论社区：https://t.co/jRHHOTrI7R\n独立药物信息检查网站，可以查药物相互作用和识别药品和药物百科：https://t.co/9z…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2124910679060853076",
+        "created_at": "2026-11-23T16:59:19.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T17:59:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124910679060853076"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2053116713692966913",
+              "start": 3,
+              "username": "FREUNDIS4021"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Practices: Breathing techniques ⋅ Fasting ⋅ Meditation ⋅ Sensory deprivation ⋅ Sleep deprivation ⋅ Tulpa Tools: Meditation frequency ⋅ Psychedelic art ⋅ Shulgin Rating Scale ⋅ Vibes (Good vibes ⋅ Trippy vibes ⋅ Bad vibes)",
+              "display_url": "m.psychonautwiki.org/wiki/Main_Page",
+              "end": 59,
+              "expanded_url": "https://m.psychonautwiki.org/wiki/Main_Page",
+              "start": 36,
+              "status": 200,
+              "title": "PsychonautWiki",
+              "unwound_url": "https://m.psychonautwiki.org/wiki/Main_Page",
+              "url": "https://t.co/TuLOFV2dII"
+            },
+            {
+              "description": "bluelight.org is a community-driven platform that provides relevant information and dialogue about drug use and harm reduction.",
+              "display_url": "bluelight.org",
+              "end": 92,
+              "expanded_url": "https://bluelight.org/",
+              "images": [
+                {
+                  "height": 960,
+                  "url": "https://pbs.twimg.com/news_img/2123925614700662784/ygNueBn-?format=jpg&name=orig",
+                  "width": 960
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2123925614700662784/ygNueBn-?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 69,
+              "status": 200,
+              "title": "bluelight.org - A safe and credible community for harm reduction",
+              "unwound_url": "https://bluelight.org/",
+              "url": "https://t.co/jRHHOTrI7R"
+            },
+            {
+              "display_url": "t.co/9z",
+              "end": 139,
+              "start": 124,
+              "url": "https://t.co/9z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124910679060853076",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124824783640768843",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @FREUNDIS4021: 推荐一些网站\n精神活性物质wiki：https://t.co/TuLOFV2dII\n最大毒品讨论社区：https://t.co/jRHHOTrI7R\n独立药物信息检查网站，可以查药物相互作用和识别药品和药物百科：https://t.co/9z…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2053116713692966913",
+        "conversation_id": "2124824783640768843",
+        "created_at": "2026-11-23T11:18:00.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T12:18:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124824783640768843"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Practices: Breathing techniques ⋅ Fasting ⋅ Meditation ⋅ Sensory deprivation ⋅ Sleep deprivation ⋅ Tulpa Tools: Meditation frequency ⋅ Psychedelic art ⋅ Shulgin Rating Scale ⋅ Vibes (Good vibes ⋅ Trippy vibes ⋅ Bad vibes)",
+              "display_url": "m.psychonautwiki.org/wiki/Main_Page",
+              "end": 41,
+              "expanded_url": "https://m.psychonautwiki.org/wiki/Main_Page",
+              "start": 18,
+              "status": 200,
+              "title": "PsychonautWiki",
+              "unwound_url": "https://m.psychonautwiki.org/wiki/Main_Page",
+              "url": "https://t.co/TuLOFV2dII"
+            },
+            {
+              "description": "bluelight.org is a community-driven platform that provides relevant information and dialogue about drug use and harm reduction.",
+              "display_url": "bluelight.org",
+              "end": 74,
+              "expanded_url": "https://bluelight.org/",
+              "images": [
+                {
+                  "height": 960,
+                  "url": "https://pbs.twimg.com/news_img/2123925614700662784/ygNueBn-?format=jpg&name=orig",
+                  "width": 960
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2123925614700662784/ygNueBn-?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 51,
+              "status": 200,
+              "title": "bluelight.org - A safe and credible community for harm reduction",
+              "unwound_url": "https://bluelight.org/",
+              "url": "https://t.co/jRHHOTrI7R"
+            },
+            {
+              "description": "Search 24,000+ prescription, OTC, and natural medications. Peer-reviewed, clinically sourced drug information for safer, smarter health decisions.",
+              "display_url": "drugs.com",
+              "end": 129,
+              "expanded_url": "https://www.drugs.com/",
+              "images": [
+                {
+                  "height": 200,
+                  "url": "https://pbs.twimg.com/news_img/2123182531759800320/Ioc0aK5W?format=png&name=orig",
+                  "width": 200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2123182531759800320/Ioc0aK5W?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 106,
+              "status": 200,
+              "title": "Drugs.com – Know More. Be Sure.",
+              "unwound_url": "https://www.drugs.com/",
+              "url": "https://t.co/9zHS9sQNIM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124824783640768843",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 152,
+          "impression_count": 12164,
+          "like_count": 140,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "推荐一些网站\n精神活性物质wiki：https://t.co/TuLOFV2dII\n最大毒品讨论社区：https://t.co/jRHHOTrI7R\n独立药物信息检查网站，可以查药物相互作用和识别药品和药物百科：https://t.co/9zHS9sQNIM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "我叫七七/互fo/漏fo可以私我\n亚文化/穿孔/od/自伤 会标预警\n双相/死人/多意识体\n好友位52纯绿聊天开朋友圈",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2124910679060853076",
+        "name": "下水道",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1154,
+          "following_count": 739,
+          "like_count": 3857,
+          "listed_count": 0,
+          "media_count": 188,
+          "tweet_count": 2299
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-09T14:16:39.000Z",
+        "description": "https://t.co/St6DRfqBjY",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "miyu.link/Freundis",
+                "end": 23,
+                "expanded_url": "https://miyu.link/Freundis",
+                "start": 0,
+                "url": "https://t.co/St6DRfqBjY"
+              }
+            ]
+          }
+        },
+        "id": "2053116713692966913",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124909601787466191",
+        "name": "我是废物",
+        "pinned_tweet_id": "2124824783640768843",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053116713692966913/1789147667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098462897680916480/q1GfhQI__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 555,
+          "following_count": 505,
+          "like_count": 1080,
+          "listed_count": 0,
+          "media_count": 116,
+          "tweet_count": 667
+        },
+        "url": "",
+        "username": "FREUNDIS4021",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

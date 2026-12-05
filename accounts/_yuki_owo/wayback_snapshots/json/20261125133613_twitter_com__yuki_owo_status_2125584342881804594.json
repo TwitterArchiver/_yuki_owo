@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125584328285720576"
+      ]
+    },
+    "author_id": "1957509667787325440",
+    "conversation_id": "2125584342881804594",
+    "created_at": "2026-11-25T13:36:13.000Z",
+    "display_text_range": [
+      0,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T14:36:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125584342881804594"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/xHB93GJoWW",
+          "end": 50,
+          "expanded_url": "https://x.com/_yuki_owo/status/2125584342881804594/photo/1",
+          "media_key": "3_2125584328285720576",
+          "start": 27,
+          "url": "https://t.co/xHB93GJoWW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125584342881804594",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125584328285720576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "ai生成非自残引导审核不要再封我号了\n脖子下五子棋中 https://t.co/xHB93GJoWW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2125584328285720576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-Xr0ubkAAemGX.jpg",
+        "width": 575
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125584328285720576"
+          ]
+        },
+        "author_id": "1957509667787325440",
+        "conversation_id": "2125584342881804594",
+        "created_at": "2026-11-25T13:36:13.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T14:36:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125584342881804594"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xHB93GJoWW",
+              "end": 50,
+              "expanded_url": "https://x.com/_yuki_owo/status/2125584342881804594/photo/1",
+              "media_key": "3_2125584328285720576",
+              "start": 27,
+              "url": "https://t.co/xHB93GJoWW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125584342881804594",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125584328285720576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "ai生成非自残引导审核不要再封我号了\n脖子下五子棋中 https://t.co/xHB93GJoWW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "我叫七七/互fo/漏fo可以私我\n亚文化/穿孔/od/自伤 会标预警\n双相/死人/多意识体\n好友位52纯绿聊天开朋友圈",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2125584342881804594",
+        "name": "下水道",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1155,
+          "following_count": 740,
+          "like_count": 3862,
+          "listed_count": 0,
+          "media_count": 193,
+          "tweet_count": 2311
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

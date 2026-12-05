@@ -1,0 +1,381 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112581430996082690",
+        "3_2112581431042228224",
+        "3_2112581430996004864"
+      ],
+      "media_source_tweet_id": [
+        "2112581440689086897",
+        "2112581440689086897",
+        "2112581440689086897"
+      ]
+    },
+    "author_id": "1957509667787325440",
+    "conversation_id": "2113216472243945613",
+    "created_at": "2026-10-22T10:30:43.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T11:30:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113216472243945613"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1955916052925452288",
+          "start": 3,
+          "username": "berrybun_04"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/wXmc7QVa7m",
+          "end": 46,
+          "expanded_url": "https://x.com/berrybun_04/status/2112581440689086897/photo/1",
+          "media_key": "3_2112581430996082690",
+          "start": 23,
+          "url": "https://t.co/wXmc7QVa7m"
+        },
+        {
+          "display_url": "pic.x.com/wXmc7QVa7m",
+          "end": 46,
+          "expanded_url": "https://x.com/berrybun_04/status/2112581440689086897/photo/1",
+          "media_key": "3_2112581431042228224",
+          "start": 23,
+          "url": "https://t.co/wXmc7QVa7m"
+        },
+        {
+          "display_url": "pic.x.com/wXmc7QVa7m",
+          "end": 46,
+          "expanded_url": "https://x.com/berrybun_04/status/2112581440689086897/photo/1",
+          "media_key": "3_2112581430996004864",
+          "start": 23,
+          "url": "https://t.co/wXmc7QVa7m"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113216472243945613",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112581430996082690"
+      },
+      {
+        "media_key": "3_2112581431042228224"
+      },
+      {
+        "media_key": "3_2112581430996004864"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 384
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112581440689086897",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @berrybun_04: 一滴泪死了 https://t.co/wXmc7QVa7m"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2112581430996082690",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFlnlmboAI5HQa.jpg",
+        "width": 1046
+      },
+      {
+        "height": 1250,
+        "media_key": "3_2112581431042228224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFlnlxbwAAnYSj.jpg",
+        "width": 1320
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112581430996004864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFlnlmacAADPdp.jpg",
+        "width": 970
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112581430996082690",
+            "3_2112581431042228224",
+            "3_2112581430996004864"
+          ],
+          "media_source_tweet_id": [
+            "2112581440689086897",
+            "2112581440689086897",
+            "2112581440689086897"
+          ]
+        },
+        "author_id": "1957509667787325440",
+        "conversation_id": "2113216472243945613",
+        "created_at": "2026-10-22T10:30:43.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T11:30:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113216472243945613"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1955916052925452288",
+              "start": 3,
+              "username": "berrybun_04"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wXmc7QVa7m",
+              "end": 46,
+              "expanded_url": "https://x.com/berrybun_04/status/2112581440689086897/photo/1",
+              "media_key": "3_2112581430996082690",
+              "start": 23,
+              "url": "https://t.co/wXmc7QVa7m"
+            },
+            {
+              "display_url": "pic.x.com/wXmc7QVa7m",
+              "end": 46,
+              "expanded_url": "https://x.com/berrybun_04/status/2112581440689086897/photo/1",
+              "media_key": "3_2112581431042228224",
+              "start": 23,
+              "url": "https://t.co/wXmc7QVa7m"
+            },
+            {
+              "display_url": "pic.x.com/wXmc7QVa7m",
+              "end": 46,
+              "expanded_url": "https://x.com/berrybun_04/status/2112581440689086897/photo/1",
+              "media_key": "3_2112581430996004864",
+              "start": 23,
+              "url": "https://t.co/wXmc7QVa7m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113216472243945613",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112581430996082690"
+          },
+          {
+            "media_key": "3_2112581431042228224"
+          },
+          {
+            "media_key": "3_2112581430996004864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 384
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112581440689086897",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @berrybun_04: 一滴泪死了 https://t.co/wXmc7QVa7m"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112581430996082690",
+            "3_2112581431042228224",
+            "3_2112581430996004864"
+          ]
+        },
+        "author_id": "1955916052925452288",
+        "conversation_id": "2112581440689086897",
+        "created_at": "2026-10-20T16:27:19.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T17:27:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112581440689086897"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wXmc7QVa7m",
+              "end": 29,
+              "expanded_url": "https://x.com/berrybun_04/status/2112581440689086897/photo/1",
+              "media_key": "3_2112581430996082690",
+              "start": 6,
+              "url": "https://t.co/wXmc7QVa7m"
+            },
+            {
+              "display_url": "pic.x.com/wXmc7QVa7m",
+              "end": 29,
+              "expanded_url": "https://x.com/berrybun_04/status/2112581440689086897/photo/1",
+              "media_key": "3_2112581431042228224",
+              "start": 6,
+              "url": "https://t.co/wXmc7QVa7m"
+            },
+            {
+              "display_url": "pic.x.com/wXmc7QVa7m",
+              "end": 29,
+              "expanded_url": "https://x.com/berrybun_04/status/2112581440689086897/photo/1",
+              "media_key": "3_2112581430996004864",
+              "start": 6,
+              "url": "https://t.co/wXmc7QVa7m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112581440689086897",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112581430996082690"
+          },
+          {
+            "media_key": "3_2112581431042228224"
+          },
+          {
+            "media_key": "3_2112581430996004864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 457,
+          "impression_count": 1531960,
+          "like_count": 12842,
+          "quote_count": 275,
+          "reply_count": 1451,
+          "retweet_count": 384
+        },
+        "reply_settings": "everyone",
+        "text": "一滴泪死了 https://t.co/wXmc7QVa7m"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "我叫七七/互fo/漏fo可以私我\n穿孔/od/自伤会标预警\n门槛恢复52\n八号后恢复南京fomoxyz每日挂壁",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2113216472243945613",
+        "name": "下水道",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1791623042",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110080029652869120/wvllfToq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1152,
+          "following_count": 743,
+          "like_count": 3863,
+          "listed_count": 0,
+          "media_count": 169,
+          "tweet_count": 2247
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-14T08:55:10.000Z",
+        "description": "我好呆萌 好想哭\n另一个我@fadai202202",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 13,
+                "username": "fadai202202"
+              }
+            ]
+          }
+        },
+        "id": "1955916052925452288",
+        "is_identity_verified": false,
+        "location": "你心里",
+        "most_recent_tweet_id": "2113127557126336774",
+        "name": "呆呆",
+        "pinned_tweet_id": "2102689485352050965",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1955916052925452288/1776340004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053627084942258176/hlAO1A4E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7415,
+          "following_count": 1,
+          "like_count": 546,
+          "listed_count": 6,
+          "media_count": 136,
+          "tweet_count": 1057
+        },
+        "url": "",
+        "username": "berrybun_04",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

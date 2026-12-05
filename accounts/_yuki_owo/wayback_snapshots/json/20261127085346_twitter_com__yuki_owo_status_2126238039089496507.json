@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2126238039089496507",
+    "created_at": "2026-11-27T08:53:46.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T09:53:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126238039089496507"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1476425407620476929",
+          "start": 3,
+          "username": "ovoxx36"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126238039089496507",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1177
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125589401166033350",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ovoxx36: 眼睛必须不停地浏览，大拇指不停地刷，要一直往我的大脑里塞东西，一旦有一点缝隙开始想和人生啊目标啊未来啊沾边的事就会躯体化到呕吐发抖心绞痛"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2126238039089496507",
+        "created_at": "2026-11-27T08:53:46.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:53:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126238039089496507"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1476425407620476929",
+              "start": 3,
+              "username": "ovoxx36"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126238039089496507",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1177
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125589401166033350",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ovoxx36: 眼睛必须不停地浏览，大拇指不停地刷，要一直往我的大脑里塞东西，一旦有一点缝隙开始想和人生啊目标啊未来啊沾边的事就会躯体化到呕吐发抖心绞痛"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1476425407620476929",
+        "conversation_id": "2125589401166033350",
+        "created_at": "2026-11-25T13:56:19.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T14:56:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125589401166033350"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125589401166033350",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 353,
+          "impression_count": 138470,
+          "like_count": 7630,
+          "quote_count": 88,
+          "reply_count": 84,
+          "retweet_count": 1177
+        },
+        "reply_settings": "everyone",
+        "text": "眼睛必须不停地浏览，大拇指不停地刷，要一直往我的大脑里塞东西，一旦有一点缝隙开始想和人生啊目标啊未来啊沾边的事就会躯体化到呕吐发抖心绞痛"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "可以叫我七七\n双相/OD/穿孔/多意识体/同类互fo\n漏fo私我",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2126238039089496507",
+        "name": "下水道",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1197,
+          "following_count": 741,
+          "like_count": 3867,
+          "listed_count": 0,
+          "media_count": 194,
+          "tweet_count": 2338
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-30T05:30:41.000Z",
+        "description": "我是精神病知道了吗？\n我不聊骚，没门槛，纯偷文案的 发偶尔性情发点心里话。\n我是oder 我不保证我说话的真实性\n随便更",
+        "id": "1476425407620476929",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126237969300455709",
+        "name": "肥宅命",
+        "pinned_tweet_id": "2125192746139041936",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1476425407620476929/1793147880",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114157178299064320/M7qM5GPi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 120,
+          "following_count": 6,
+          "like_count": 16,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 736
+        },
+        "url": "",
+        "username": "ovoxx36",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

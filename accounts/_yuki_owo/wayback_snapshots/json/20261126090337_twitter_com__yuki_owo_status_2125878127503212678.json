@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2125467868360024430",
+    "created_at": "2026-11-26T09:03:37.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T10:03:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125878127503212678"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1845024877553778689",
+          "start": 0,
+          "username": "yuki9uk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125878127503212678",
+    "in_reply_to_user_id": "1845024877553778689",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125715584340115657",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuki9uk 笑死我"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2125467868360024430",
+        "created_at": "2026-11-26T09:03:37.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T10:03:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125878127503212678"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1845024877553778689",
+              "start": 0,
+              "username": "yuki9uk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125878127503212678",
+        "in_reply_to_user_id": "1845024877553778689",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125715584340115657",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuki9uk 笑死我"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1845024877553778689",
+        "conversation_id": "2125467868360024430",
+        "created_at": "2026-11-25T22:17:43.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T23:17:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125715584340115657"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1957509667787325440",
+              "start": 0,
+              "username": "_yuki_owo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125715584340115657",
+        "in_reply_to_user_id": "1957509667787325440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 273,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125467868360024430",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_yuki_owo 好醜。事媽"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2125878127503212678",
+        "name": "下水道",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1186,
+          "following_count": 740,
+          "like_count": 3862,
+          "listed_count": 0,
+          "media_count": 193,
+          "tweet_count": 2319
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-12T08:53:13.000Z",
+        "description": "我的生活就像明宰铉跳perfume   像金桐儇跳咆哮 像金善旴跳getaguitar 像韩泰山跳water像孙英宰跳fashion 孙英宰跳bad像崔秀彬跳Lucifer 像黄寅拓跳heymama 像吕焕雄跳smoke 像吴是温跳likejennie 像金到均跳ggez像滨田朝光跳loveshot",
+        "id": "1845024877553778689",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125717695240999273",
+        "name": "yuki",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1845024877553778689/1795381916",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125003551562993664/YvM0cp_Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 10,
+          "like_count": 2287,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 31
+        },
+        "url": "",
+        "username": "yuki9uk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

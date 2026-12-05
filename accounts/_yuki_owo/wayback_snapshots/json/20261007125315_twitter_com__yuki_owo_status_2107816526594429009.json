@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107816521548607489"
+      ]
+    },
+    "author_id": "1957509667787325440",
+    "conversation_id": "2107816526594429009",
+    "created_at": "2026-10-07T12:53:15.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T13:53:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107816526594429009"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/EkKXYGWmVj",
+          "end": 26,
+          "expanded_url": "https://x.com/_yuki_owo/status/2107816526594429009/photo/1",
+          "media_key": "3_2107816521548607489",
+          "start": 3,
+          "url": "https://t.co/EkKXYGWmVj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107816526594429009",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107816521548607489"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "短发 https://t.co/EkKXYGWmVj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2107816521548607489",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUB39WqasAE4gQK.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107816521548607489"
+          ]
+        },
+        "author_id": "1957509667787325440",
+        "conversation_id": "2107816526594429009",
+        "created_at": "2026-10-07T12:53:15.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T13:53:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107816526594429009"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EkKXYGWmVj",
+              "end": 26,
+              "expanded_url": "https://x.com/_yuki_owo/status/2107816526594429009/photo/1",
+              "media_key": "3_2107816521548607489",
+              "start": 3,
+              "url": "https://t.co/EkKXYGWmVj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107816526594429009",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107816521548607489"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "短发 https://t.co/EkKXYGWmVj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "我叫七七/互fo/漏fo可以私我\n穿孔/od/自伤会标预警\n不收门槛/不线下/不卖/随缘交友\n八号后恢复南京fomoxyz每日挂壁",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2107816526594429009",
+        "name": "下水道",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1790823513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104216495492681728/EGXf1JbT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1143,
+          "following_count": 745,
+          "like_count": 3846,
+          "listed_count": 0,
+          "media_count": 153,
+          "tweet_count": 2222
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

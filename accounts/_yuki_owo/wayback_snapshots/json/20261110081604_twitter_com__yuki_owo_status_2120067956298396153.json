@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2120067956298396153",
+    "created_at": "2026-11-10T08:16:04.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T09:16:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120067956298396153"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2078779772361232385",
+          "start": 3,
+          "username": "gaochao17lngs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120067956298396153",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 101
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119375404268228787",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gaochao17lngs: 我的小众易怒点：打开vpn翻墙很顺畅一点都不卡，但是中途使用国内软件需要把vpn断开，，"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2120067956298396153",
+        "created_at": "2026-11-10T08:16:04.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T09:16:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120067956298396153"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2078779772361232385",
+              "start": 3,
+              "username": "gaochao17lngs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120067956298396153",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 101
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119375404268228787",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gaochao17lngs: 我的小众易怒点：打开vpn翻墙很顺畅一点都不卡，但是中途使用国内软件需要把vpn断开，，"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2078779772361232385",
+        "conversation_id": "2119375404268228787",
+        "created_at": "2026-11-08T10:24:07.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T11:24:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119375404268228787"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119375404268228787",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 60,
+          "impression_count": 206296,
+          "like_count": 4207,
+          "quote_count": 19,
+          "reply_count": 186,
+          "retweet_count": 101
+        },
+        "reply_settings": "everyone",
+        "text": "我的小众易怒点：打开vpn翻墙很顺畅一点都不卡，但是中途使用国内软件需要把vpn断开，，"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "我叫七七/互fo/漏fo可以私我\n穿孔/od/自伤会标预警\n🚪52纯绿聊天\n八号后恢复南京fomoxyz每日挂壁",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2120067956298396153",
+        "name": "下水道",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1791623042",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110080029652869120/wvllfToq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1151,
+          "following_count": 740,
+          "like_count": 3851,
+          "listed_count": 0,
+          "media_count": 177,
+          "tweet_count": 2263
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-19T09:52:18.000Z",
+        "description": "07年大学生 ai爱好者",
+        "id": "2078779772361232385",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120062515975721136",
+        "name": "okaolu",
+        "pinned_tweet_id": "2108603458182094874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2078779772361232385/1793167640",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093645726404472832/6-KNDj36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10918,
+          "following_count": 7840,
+          "like_count": 1283,
+          "listed_count": 20,
+          "media_count": 233,
+          "tweet_count": 24302
+        },
+        "url": "",
+        "username": "gaochao17lngs",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

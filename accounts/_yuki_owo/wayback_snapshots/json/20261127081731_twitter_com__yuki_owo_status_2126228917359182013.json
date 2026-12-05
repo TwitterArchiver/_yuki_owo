@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2125967326818549874",
+    "created_at": "2026-11-27T08:17:31.000Z",
+    "display_text_range": [
+      10,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T09:17:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126228917359182013"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2110782182025498624",
+          "start": 0,
+          "username": "Shuer3xv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126228917359182013",
+    "in_reply_to_user_id": "2110782182025498624",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125976087851352268",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Shuer3xv 🫂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2125967326818549874",
+        "created_at": "2026-11-27T08:17:31.000Z",
+        "display_text_range": [
+          10,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:17:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126228917359182013"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2110782182025498624",
+              "start": 0,
+              "username": "Shuer3xv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126228917359182013",
+        "in_reply_to_user_id": "2110782182025498624",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125976087851352268",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Shuer3xv 🫂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110782182025498624",
+        "conversation_id": "2125967326818549874",
+        "created_at": "2026-11-26T15:32:52.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T16:32:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125976087851352268"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1957509667787325440",
+              "start": 0,
+              "username": "_yuki_owo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125976087851352268",
+        "in_reply_to_user_id": "1957509667787325440",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 56,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125967326818549874",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_yuki_owo 抱抱🫂"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "可以叫我七七\n双相/OD/穿孔/多意识体/同类互fo\n漏fo私我",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2126228917359182013",
+        "name": "下水道",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1197,
+          "following_count": 741,
+          "like_count": 3864,
+          "listed_count": 0,
+          "media_count": 194,
+          "tweet_count": 2333
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-15T17:19:06.000Z",
+        "description": "💊🍺🩸🚬｜可以叫我老鼠｜欢迎同类/友善的人互fo｜恐影妹｜友所有（除了傲慢健全b）｜赞赏备注qq号",
+        "id": "2110782182025498624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126008204882837919",
+        "name": "希望你对我的爱意如杀意般强烈",
+        "pinned_tweet_id": "2125817886921097425",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118238307494846464/BGq5Ffx-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 281,
+          "following_count": 109,
+          "like_count": 1308,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 406
+        },
+        "url": "",
+        "username": "Shuer3xv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

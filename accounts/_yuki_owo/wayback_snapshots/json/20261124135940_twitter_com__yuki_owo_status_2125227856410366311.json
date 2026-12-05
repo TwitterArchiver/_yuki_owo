@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2124461705975738677",
+    "created_at": "2026-11-24T13:59:40.000Z",
+    "display_text_range": [
+      9,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T14:59:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125227856410366311"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2103549791204749312",
+          "start": 0,
+          "username": "AMAtztz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125227856410366311",
+    "in_reply_to_user_id": "2103549791204749312",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124461705975738677",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AMAtztz 蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2124461696479895552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuaqDWboAAWZk7.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2124461705975738677",
+        "created_at": "2026-11-24T13:59:40.000Z",
+        "display_text_range": [
+          9,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T14:59:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125227856410366311"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2103549791204749312",
+              "start": 0,
+              "username": "AMAtztz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125227856410366311",
+        "in_reply_to_user_id": "2103549791204749312",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124461705975738677",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AMAtztz 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124461696479895552"
+          ]
+        },
+        "author_id": "2103549791204749312",
+        "conversation_id": "2124461705975738677",
+        "created_at": "2026-11-22T11:15:15.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T12:15:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124461705975738677"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2AtZcOJlRn",
+              "end": 98,
+              "expanded_url": "https://x.com/AMAtztz/status/2124461705975738677/photo/1",
+              "media_key": "3_2124461696479895552",
+              "start": 75,
+              "url": "https://t.co/2AtZcOJlRn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124461705975738677",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124461696479895552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 8836,
+          "like_count": 225,
+          "quote_count": 6,
+          "reply_count": 194,
+          "retweet_count": 179
+        },
+        "reply_settings": "everyone",
+        "text": "前世@duomihenniubi\n愈美片抽奖11.25开奖\n一等奖2盒🌽折60\n二等奖1盒🌽折30\n参与条件 点赞评论转发\n我会用ai抽奖中奖会通知 https://t.co/2AtZcOJlRn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "我叫七七/互fo/漏fo可以私我\n亚文化/穿孔/od/自伤 会标预警\n双相/死人/多意识体\n好友位52纯绿聊天开朋友圈",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2125227856410366311",
+        "name": "下水道",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1153,
+          "following_count": 739,
+          "like_count": 3864,
+          "listed_count": 0,
+          "media_count": 190,
+          "tweet_count": 2306
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-25T18:20:02.000Z",
+        "description": "愈美片🌽普瑞巴林🍊批发零售拼团价全网最低\n百盒团🌽20 🍊普50\n🐧2740768411 前世@duomihenniubi\n✈️https://t.co/4MVZ6clKvc",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 47,
+                "username": "duomihenniubi"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/+tfjA5_YUEWg5Y…",
+                "end": 87,
+                "expanded_url": "https://t.me/+tfjA5_YUEWg5YjM1",
+                "start": 64,
+                "url": "https://t.co/4MVZ6clKvc"
+              }
+            ]
+          }
+        },
+        "id": "2103549791204749312",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125217155335745933",
+        "name": "普瑞神（愈美🌽普瑞巴林）",
+        "pinned_tweet_id": "2124460995158683805",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103549791204749312/1790360499",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103550435437273088/nJi-WqK0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 214,
+          "following_count": 232,
+          "like_count": 373,
+          "listed_count": 1,
+          "media_count": 4,
+          "tweet_count": 44
+        },
+        "url": "",
+        "username": "AMAtztz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

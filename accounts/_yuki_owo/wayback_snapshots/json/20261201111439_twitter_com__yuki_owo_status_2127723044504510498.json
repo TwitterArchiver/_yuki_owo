@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2127443496332366142",
+    "created_at": "2026-12-01T11:14:39.000Z",
+    "display_text_range": [
+      7,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T12:14:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127723044504510498"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2125163250828607489",
+          "start": 0,
+          "username": "rk4xe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127723044504510498",
+    "in_reply_to_user_id": "2125163250828607489",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127443496332366142",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rk4xe 老大我全家都想进这个群"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2374,
+        "media_key": "3_2127443475163758592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYYykajbwAA5UKj.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2374,
+        "media_key": "3_2127443487364874240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYYylIAaAAAGhbW.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2127443496332366142",
+        "created_at": "2026-12-01T11:14:39.000Z",
+        "display_text_range": [
+          7,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T12:14:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127723044504510498"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2125163250828607489",
+              "start": 0,
+              "username": "rk4xe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127723044504510498",
+        "in_reply_to_user_id": "2125163250828607489",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127443496332366142",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rk4xe 老大我全家都想进这个群"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127443475163758592",
+            "3_2127443487364874240"
+          ]
+        },
+        "author_id": "2125163250828607489",
+        "conversation_id": "2127443496332366142",
+        "created_at": "2026-11-30T16:43:50.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T17:43:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127443496332366142"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PjAoSc9P0T",
+              "end": 36,
+              "expanded_url": "https://x.com/rk4xe/status/2127443496332366142/photo/1",
+              "media_key": "3_2127443475163758592",
+              "start": 13,
+              "url": "https://t.co/PjAoSc9P0T"
+            },
+            {
+              "display_url": "pic.x.com/PjAoSc9P0T",
+              "end": 36,
+              "expanded_url": "https://x.com/rk4xe/status/2127443496332366142/photo/2",
+              "media_key": "3_2127443487364874240",
+              "start": 13,
+              "url": "https://t.co/PjAoSc9P0T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127443496332366142",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127443475163758592"
+          },
+          {
+            "media_key": "3_2127443487364874240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 7072,
+          "like_count": 94,
+          "quote_count": 0,
+          "reply_count": 22,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "买了10t这个我是解离鬼 https://t.co/PjAoSc9P0T"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "可以叫我七七\n双相/OD/穿孔/多意识体/同类互fo\n漏fo私我",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2127723044504510498",
+        "name": "一千零一次你慘死在我夢里",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1191,
+          "following_count": 748,
+          "like_count": 3872,
+          "listed_count": 0,
+          "media_count": 196,
+          "tweet_count": 2346
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-24T09:43:28.000Z",
+        "description": "我是巧克力二世，改名防晶避避风头💊都回 友见证友跨友所有人 重度dxm爱好者 17岁身高163体重80斤 性别男 取向男 爱好男",
+        "id": "2125163250828607489",
+        "is_identity_verified": false,
+        "location": "距离你1.7公里",
+        "most_recent_tweet_id": "2127703417540030466",
+        "name": "蔡徐坤爱od",
+        "pinned_tweet_id": "2127609584353427619",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2125163250828607489/1795532582",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125819816984645632/4kxekixd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 401,
+          "following_count": 365,
+          "like_count": 789,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 469
+        },
+        "url": "",
+        "username": "rk4xe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

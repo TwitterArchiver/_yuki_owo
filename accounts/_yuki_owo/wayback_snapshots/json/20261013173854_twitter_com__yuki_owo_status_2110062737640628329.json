@@ -1,0 +1,542 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2109677981954392567",
+    "created_at": "2026-10-13T17:38:54.000Z",
+    "display_text_range": [
+      76,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T18:38:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110062737640628329"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1811393690008756225",
+          "start": 0,
+          "username": "_korekuni_ryuji"
+        },
+        {
+          "end": 30,
+          "id": "2092680299796905984",
+          "start": 17,
+          "username": "xiaozhi_0801"
+        },
+        {
+          "end": 45,
+          "id": "1626209229542666240",
+          "start": 31,
+          "username": "Himenoskyland"
+        },
+        {
+          "end": 53,
+          "id": "1989783807122354176",
+          "start": 46,
+          "username": "q8ofin"
+        },
+        {
+          "end": 63,
+          "id": "2082437931290267648",
+          "start": 54,
+          "username": "Kinzyful"
+        },
+        {
+          "end": 75,
+          "id": "2072699786336075776",
+          "start": 64,
+          "username": "zhiyeranxi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110062737640628329",
+    "in_reply_to_user_id": "1811393690008756225",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109677981954392567",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_korekuni_ryuji @xiaozhi_0801 @Himenoskyland @q8ofin @Kinzyful @zhiyeranxi 我去我去"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2392,
+        "media_key": "3_2109677969207959552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUcU73kboAAMmvD.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2109677981954392567",
+        "created_at": "2026-10-13T17:38:54.000Z",
+        "display_text_range": [
+          76,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T18:38:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110062737640628329"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1811393690008756225",
+              "start": 0,
+              "username": "_korekuni_ryuji"
+            },
+            {
+              "end": 30,
+              "id": "2092680299796905984",
+              "start": 17,
+              "username": "xiaozhi_0801"
+            },
+            {
+              "end": 45,
+              "id": "1626209229542666240",
+              "start": 31,
+              "username": "Himenoskyland"
+            },
+            {
+              "end": 53,
+              "id": "1989783807122354176",
+              "start": 46,
+              "username": "q8ofin"
+            },
+            {
+              "end": 63,
+              "id": "2082437931290267648",
+              "start": 54,
+              "username": "Kinzyful"
+            },
+            {
+              "end": 75,
+              "id": "2072699786336075776",
+              "start": 64,
+              "username": "zhiyeranxi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110062737640628329",
+        "in_reply_to_user_id": "1811393690008756225",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109677981954392567",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_korekuni_ryuji @xiaozhi_0801 @Himenoskyland @q8ofin @Kinzyful @zhiyeranxi 我去我去"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109677969207959552"
+          ]
+        },
+        "author_id": "1811393690008756225",
+        "conversation_id": "2109677981954392567",
+        "created_at": "2026-10-12T16:10:01.000Z",
+        "display_text_range": [
+          0,
+          176
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T17:10:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109677981954392567"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 20,
+              "id": "2092680299796905984",
+              "start": 7,
+              "username": "xiaozhi_0801"
+            },
+            {
+              "end": 40,
+              "id": "1626209229542666240",
+              "start": 26,
+              "username": "Himenoskyland"
+            },
+            {
+              "end": 55,
+              "id": "1957509667787325440",
+              "start": 45,
+              "username": "_yuki_owo"
+            },
+            {
+              "end": 97,
+              "id": "1989783807122354176",
+              "start": 90,
+              "username": "q8ofin"
+            },
+            {
+              "end": 110,
+              "id": "2082437931290267648",
+              "start": 101,
+              "username": "Kinzyful"
+            },
+            {
+              "end": 124,
+              "id": "2072699786336075776",
+              "start": 113,
+              "username": "zhiyeranxi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tAMdJxcnuA",
+              "end": 200,
+              "expanded_url": "https://x.com/_korekuni_ryuji/status/2109677981954392567/photo/1",
+              "media_key": "3_2109677969207959552",
+              "start": 177,
+              "url": "https://t.co/tAMdJxcnuA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109677981954392567",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109677969207959552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 803,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "开奖\n一等奖:@xiaozhi_0801 \n二等奖:@Himenoskyland\n三等奖:@_yuki_owo \n安慰奖1.5gpr原粉（可以选择不要喵，邮费都能买一克了！！）\n:@q8ofin  \n:@Kinzyful \n:@zhiyeranxi \n以上可以私聊我了喵，不过我不包邮费了，已经解释过了，不需要直接叫我重抽就好🙏🏻\n胶囊在路上，到了就装 https://t.co/tAMdJxcnuA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "我叫七七/互fo/漏fo可以私我\n穿孔/od/自伤会标预警\n不收门槛/不线下/不卖/随缘交友\n八号后恢复南京fomoxyz每日挂壁",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2110062737640628329",
+        "name": "下水道",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1791623042",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104216495492681728/EGXf1JbT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1155,
+          "following_count": 744,
+          "like_count": 3869,
+          "listed_count": 0,
+          "media_count": 159,
+          "tweet_count": 2234
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-11T13:34:50.000Z",
+        "description": "我是物语，我脑子有病\n前世:@Mikatsuki_iryu\n地雷系/重力系/病娇全肯定bot\n想骚扰我🚪68纯绿，接线下非绿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 14,
+                "username": "Mikatsuki_iryu"
+              }
+            ]
+          }
+        },
+        "id": "1811393690008756225",
+        "is_identity_verified": false,
+        "location": "Kasukabe-shi, Saitama",
+        "most_recent_tweet_id": "2110062606673408130",
+        "name": "♪物语咏叹调♪🐈‍⬛",
+        "pinned_tweet_id": "2105995622876881388",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1811393690008756225/1791723505",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109262477406109696/kyvMsNhw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 360,
+          "following_count": 223,
+          "like_count": 2235,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 1787
+        },
+        "url": "",
+        "username": "_korekuni_ryuji",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T18:29:22.000Z",
+        "description": "只是一個善良的人呀。\n互fo互轉請大膽私信…長期開放閑聊模塊\n防炸：@xiaozhi_1989_64\ntg：https://t.co/aenFptp7hm",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 34,
+                "username": "xiaozhi_1989_64"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/xiaozhi_0801",
+                "end": 77,
+                "expanded_url": "https://t.me/xiaozhi_0801",
+                "start": 54,
+                "url": "https://t.co/aenFptp7hm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zhi68399/bit",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zhi68399/bit",
+                "start": 0,
+                "url": "https://t.co/eJ9W79m8Ac"
+              }
+            ]
+          }
+        },
+        "id": "2092680299796905984",
+        "is_identity_verified": false,
+        "location": "牆內聯繫請過🚪5.2",
+        "most_recent_tweet_id": "2110019304012063177",
+        "name": "滯⁶",
+        "pinned_tweet_id": "2092684925942256007",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092680299796905984/1787769409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092680953135276032/KdZz1L4l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 288,
+          "following_count": 197,
+          "like_count": 630,
+          "listed_count": 0,
+          "media_count": 66,
+          "tweet_count": 953
+        },
+        "url": "https://t.co/eJ9W79m8Ac",
+        "username": "xiaozhi_0801",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-16T13:18:24.000Z",
+        "description": "人这种东西什么都能习惯的\n提问箱：https://t.co/xj61wXv6nQ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/skyland57437",
+                "end": 40,
+                "expanded_url": "https://ngl.link/skyland57437",
+                "start": 17,
+                "url": "https://t.co/xj61wXv6nQ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+Y_aYh0eqcfZmY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+Y_aYh0eqcfZmYjZl",
+                "start": 0,
+                "url": "https://t.co/SeILV17tKQ"
+              }
+            ]
+          }
+        },
+        "id": "1626209229542666240",
+        "is_identity_verified": false,
+        "location": "🚪52/88/288",
+        "most_recent_tweet_id": "2110034684809974212",
+        "name": "小真",
+        "pinned_tweet_id": "2086063910944415948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1626209229542666240/1788787813",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087525649556832256/L_NokrLS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 673,
+          "following_count": 339,
+          "like_count": 1913,
+          "listed_count": 1,
+          "media_count": 87,
+          "tweet_count": 1161
+        },
+        "url": "https://t.co/SeILV17tKQ",
+        "username": "Himenoskyland",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-15T19:53:33.000Z",
+        "description": "无聊什么神人都来找我聊天好不好 私信都会回欢迎互fo\n🚪28.8纯绿 开放朋友圈 聊天\n碎碎念/18/ 打瓦/舞萌/餐劵/藥/不月抛不聊骚",
+        "id": "1989783807122354176",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110045503304114643",
+        "name": "sliik",
+        "pinned_tweet_id": "2092152012771385571",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1989783807122354176/1784878990",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081067376716726272/2CsvpxYb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 152,
+          "following_count": 48,
+          "like_count": 138,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 386
+        },
+        "url": "",
+        "username": "q8ofin",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-29T12:09:04.000Z",
+        "description": "三的十次方分之一概率的相信和爱\n重抑重焦|asd|cptsd|aspd|ed|shed|od|",
+        "id": "2082437931290267648",
+        "is_identity_verified": false,
+        "location": "此处",
+        "most_recent_tweet_id": "2110007993802899577",
+        "name": "mistletoe",
+        "pinned_tweet_id": "2106049099774808174",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082437931290267648/1789759124",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097645023793926144/vA6HGbc__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 172,
+          "following_count": 157,
+          "like_count": 1516,
+          "listed_count": 0,
+          "media_count": 120,
+          "tweet_count": 750
+        },
+        "url": "",
+        "username": "Kinzyful",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-02T15:14:29.000Z",
+        "description": "这是梦与幻的乐园 记录着虚幻的世界\n性格飘忽不定，坚定的悲剧爱好者\n负能量与正能量的集合体 预感到自己会在某个夏日结束前离开",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%A4%9C%E5%8…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%A4%9C%E5%87%AA%E6%B1%90%E6%9F%931",
+                "start": 0,
+                "url": "https://t.co/LtxUZ7iP7i"
+              }
+            ]
+          }
+        },
+        "id": "2072699786336075776",
+        "is_identity_verified": false,
+        "location": "Dream country",
+        "most_recent_tweet_id": "2110052032602050707",
+        "name": "凪夜柒汐",
+        "pinned_tweet_id": "2089578761566003548",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2072699786336075776/1783005464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072700977178722304/RalLc1Iw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 300,
+          "following_count": 273,
+          "like_count": 5183,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 1081
+        },
+        "url": "https://t.co/LtxUZ7iP7i",
+        "username": "zhiyeranxi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
