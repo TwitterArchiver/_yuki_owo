@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2127974072420303036",
+    "created_at": "2026-12-04T05:12:50.000Z",
+    "display_text_range": [
+      11,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T06:12:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128719154970857788"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1802108164763983872",
+          "start": 0,
+          "username": "yosh07yao"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128719154970857788",
+    "in_reply_to_user_id": "1802108164763983872",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128551372794835057",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yosh07yao 宝贝"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2127974072420303036",
+        "created_at": "2026-12-04T05:12:50.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T06:12:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128719154970857788"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1802108164763983872",
+              "start": 0,
+              "username": "yosh07yao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128719154970857788",
+        "in_reply_to_user_id": "1802108164763983872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128551372794835057",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yosh07yao 宝贝"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1802108164763983872",
+        "conversation_id": "2127974072420303036",
+        "created_at": "2026-12-03T18:06:08.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T19:06:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128551372794835057"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1957509667787325440",
+              "start": 0,
+              "username": "_yuki_owo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128551372794835057",
+        "in_reply_to_user_id": "1957509667787325440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127974072420303036",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_yuki_owo 好美 媽媽"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "可以叫我七七\n双相/OD/穿孔/多意识体/同类互fo\n漏fo私我",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2128719154970857788",
+        "name": "一千零一次你慘死在我夢里",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1195,
+          "following_count": 750,
+          "like_count": 3879,
+          "listed_count": 0,
+          "media_count": 190,
+          "tweet_count": 2350
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-15T22:37:33.000Z",
+        "description": "🇰🇷 🇹🇼 中華民國\n07/重度抑鬱，雙相，精神分裂/od/自傷/\n可憐的小女孩一枚",
+        "id": "1802108164763983872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128551372794835057",
+        "name": "伶俐",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1802108164763983872/1765144038",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057002981770539008/E7d7GE9a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10,
+          "following_count": 47,
+          "like_count": 219,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 71
+        },
+        "url": "",
+        "username": "yosh07yao",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

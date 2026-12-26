@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2128425608229335498",
+    "created_at": "2026-12-03T13:05:48.000Z",
+    "display_text_range": [
+      10,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T14:05:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128475791776415942"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2079859346742079488",
+          "start": 0,
+          "username": "erikrulk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128475791776415942",
+    "in_reply_to_user_id": "2079859346742079488",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128447983222198463",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@erikrulk 真这样你不会觉得好"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2128425608229335498",
+        "created_at": "2026-12-03T13:05:48.000Z",
+        "display_text_range": [
+          10,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T14:05:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128475791776415942"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2079859346742079488",
+              "start": 0,
+              "username": "erikrulk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128475791776415942",
+        "in_reply_to_user_id": "2079859346742079488",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128447983222198463",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@erikrulk 真这样你不会觉得好"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2079859346742079488",
+        "conversation_id": "2128425608229335498",
+        "created_at": "2026-12-03T11:15:18.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T12:15:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128447983222198463"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1957509667787325440",
+              "start": 0,
+              "username": "_yuki_owo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128447983222198463",
+        "in_reply_to_user_id": "1957509667787325440",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128425608229335498",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_yuki_owo 真好"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "可以叫我七七\n双相/OD/穿孔/多意识体/同类互fo\n漏fo私我",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2128475791776415942",
+        "name": "一千零一次你慘死在我夢里",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1193,
+          "following_count": 751,
+          "like_count": 3879,
+          "listed_count": 0,
+          "media_count": 199,
+          "tweet_count": 2358
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-22T09:24:00.000Z",
+        "description": "全向社交，人人平等。（不喜欢的除外，电波系对于喜欢什么不喜欢什么有点玄幻。）",
+        "id": "2079859346742079488",
+        "is_identity_verified": false,
+        "location": "山东",
+        "most_recent_tweet_id": "2128456815801500002",
+        "name": "清晨——Yani Neko",
+        "pinned_tweet_id": "2092443649443577888",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079859346742079488/1788504002",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095763800461037569/4HdKkI9j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63,
+          "following_count": 58,
+          "like_count": 2033,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 1227
+        },
+        "url": "",
+        "username": "erikrulk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

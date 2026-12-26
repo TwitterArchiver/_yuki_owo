@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2132048070791807177",
+    "created_at": "2026-12-15T06:38:14.000Z",
+    "display_text_range": [
+      17,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T07:38:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132726909889056831"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2122019013488447488",
+          "start": 0,
+          "username": "NoahleeNoahyfmc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132726909889056831",
+    "in_reply_to_user_id": "2122019013488447488",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132395451060277252",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NoahleeNoahyfmc 好！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2132048070791807177",
+        "created_at": "2026-12-15T06:38:14.000Z",
+        "display_text_range": [
+          17,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T07:38:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132726909889056831"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2122019013488447488",
+              "start": 0,
+              "username": "NoahleeNoahyfmc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132726909889056831",
+        "in_reply_to_user_id": "2122019013488447488",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132395451060277252",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NoahleeNoahyfmc 好！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2122019013488447488",
+        "conversation_id": "2132048070791807177",
+        "created_at": "2026-12-14T08:41:08.000Z",
+        "display_text_range": [
+          11,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T09:41:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132395451060277252"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1957509667787325440",
+              "start": 0,
+              "username": "_yuki_owo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132395451060277252",
+        "in_reply_to_user_id": "1957509667787325440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132048070791807177",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_yuki_owo 人类会有一天像突然想自杀一样，突然想活下去"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "=七七\nBPD/overdose/DPD/同类互fo\n我很温良呀都来和我互动 你的态度=我的态度",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2132726909889056831",
+        "name": "一千零一次你慘死在我夢里",
+        "pinned_tweet_id": "2131015917832483229",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1796918932",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131058466441822208/4HrHriOr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1312,
+          "following_count": 778,
+          "like_count": 3917,
+          "listed_count": 1,
+          "media_count": 201,
+          "tweet_count": 2427
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-15T17:30:41.000Z",
+        "description": "希望可以快乐的活下去",
+        "id": "2122019013488447488",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132707567264747522",
+        "name": "Noah",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123708998532976641/4mOPRkGB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 3,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 35
+        },
+        "url": "",
+        "username": "NoahleeNoahyfmc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2131015917832483229",
+    "created_at": "2026-12-11T07:32:34.000Z",
+    "display_text_range": [
+      11,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T08:32:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131291031366996456"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1802108164763983872",
+          "start": 0,
+          "username": "yosh07yao"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131291031366996456",
+    "in_reply_to_user_id": "1802108164763983872",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131186141684764947",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yosh07yao 欧尼"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2131015917832483229",
+        "created_at": "2026-12-11T07:32:34.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T08:32:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131291031366996456"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1802108164763983872",
+              "start": 0,
+              "username": "yosh07yao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131291031366996456",
+        "in_reply_to_user_id": "1802108164763983872",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131186141684764947",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yosh07yao 欧尼"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1802108164763983872",
+        "conversation_id": "2131015917832483229",
+        "created_at": "2026-12-11T00:35:46.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T01:35:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131186141684764947"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1957509667787325440",
+              "start": 0,
+              "username": "_yuki_owo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131186141684764947",
+        "in_reply_to_user_id": "1957509667787325440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 48,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131015917832483229",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_yuki_owo 媽媽"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "可以叫我七七\nOD/穿孔/BPD/多意识体/同类互fo\n购买白菜价电子烟/互fo/聊天都可以私我\n宝贝@fancknit",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 51,
+                "username": "fancknit"
+              }
+            ]
+          }
+        },
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2131291031366996456",
+        "name": "一千零一次你慘死在我夢里",
+        "pinned_tweet_id": "2131015917832483229",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1796918932",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131058466441822208/4HrHriOr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1245,
+          "following_count": 772,
+          "like_count": 3911,
+          "listed_count": 0,
+          "media_count": 200,
+          "tweet_count": 2412
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-15T22:37:33.000Z",
+        "description": "🇰🇷 🇹🇼 中華民國\n07/重度抑鬱，雙相，精神分裂/od/自傷/\n可憐的小女孩一枚",
+        "id": "1802108164763983872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131186141684764947",
+        "name": "伶俐",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1802108164763983872/1765144038",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057002981770539008/E7d7GE9a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10,
+          "following_count": 47,
+          "like_count": 238,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 80
+        },
+        "url": "",
+        "username": "yosh07yao",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

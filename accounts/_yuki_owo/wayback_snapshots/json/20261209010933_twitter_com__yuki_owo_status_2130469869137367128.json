@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130469862044839936"
+      ]
+    },
+    "author_id": "1957509667787325440",
+    "conversation_id": "2130469869137367128",
+    "created_at": "2026-12-09T01:09:33.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T02:09:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130469869137367128"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ChnhgPFceC",
+          "end": 44,
+          "expanded_url": "https://x.com/_yuki_owo/status/2130469869137367128/photo/1",
+          "media_key": "3_2130469862044839936",
+          "start": 21,
+          "url": "https://t.co/ChnhgPFceC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130469869137367128",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130469862044839936"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "mdpcpy这次剂量不够 等两天耐受再试 https://t.co/ChnhgPFceC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2130469862044839936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZDzDUPbsAAApv4.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130469862044839936"
+          ]
+        },
+        "author_id": "1957509667787325440",
+        "conversation_id": "2130469869137367128",
+        "created_at": "2026-12-09T01:09:33.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T02:09:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130469869137367128"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ChnhgPFceC",
+              "end": 44,
+              "expanded_url": "https://x.com/_yuki_owo/status/2130469869137367128/photo/1",
+              "media_key": "3_2130469862044839936",
+              "start": 21,
+              "url": "https://t.co/ChnhgPFceC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130469869137367128",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130469862044839936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "mdpcpy这次剂量不够 等两天耐受再试 https://t.co/ChnhgPFceC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "可以叫我七七\n双相/OD/穿孔/多意识体/同类互fo\n购买白菜价电子烟私我\n漏fo私我",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2130469869137367128",
+        "name": "一千零一次你慘死在我夢里",
+        "pinned_tweet_id": "2129155039772160358",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1207,
+          "following_count": 759,
+          "like_count": 3890,
+          "listed_count": 0,
+          "media_count": 195,
+          "tweet_count": 2383
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

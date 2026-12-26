@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2130274915354099922",
+    "created_at": "2026-12-08T12:14:53.000Z",
+    "display_text_range": [
+      0,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T13:14:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130274915354099922"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2113023691852591104",
+          "start": 3,
+          "username": "MIMIsama_8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130274915354099922",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130126538821840972",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MIMIsama_8964: 我宣布药圈解散了，大家都去细读吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2130274915354099922",
+        "created_at": "2026-12-08T12:14:53.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T13:14:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130274915354099922"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2113023691852591104",
+              "start": 3,
+              "username": "MIMIsama_8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130274915354099922",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130126538821840972",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MIMIsama_8964: 我宣布药圈解散了，大家都去细读吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2113023691852591104",
+        "conversation_id": "2130126538821840972",
+        "created_at": "2026-12-08T02:25:17.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T03:25:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130126538821840972"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130126538821840972",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 5241,
+          "like_count": 147,
+          "quote_count": 4,
+          "reply_count": 22,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "我宣布药圈解散了，大家都去细读吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "可以叫我七七\n双相/OD/穿孔/多意识体/同类互fo\n购买白菜价电子烟私我\n漏fo私我",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2130274915354099922",
+        "name": "一千零一次你慘死在我夢里",
+        "pinned_tweet_id": "2129155039772160358",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1204,
+          "following_count": 760,
+          "like_count": 3887,
+          "listed_count": 0,
+          "media_count": 193,
+          "tweet_count": 2380
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-21T21:45:42.000Z",
+        "description": "都是随便瞎几把发的，lgbtia+全友好\n雷傻逼和粉红/isfp 纯黄推请别fo我\nMIMI UP 碎碎念/荒野求生/戒day8\n余额为一个hamburger\n哦对了",
+        "id": "2113023691852591104",
+        "is_identity_verified": false,
+        "location": "宛平南路600号",
+        "most_recent_tweet_id": "2130226124861121005",
+        "name": "米哥，梦想哭了。",
+        "pinned_tweet_id": "2118991614492422226",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113023691852591104/1793800984",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113032953794334720/xCobtvqR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 391,
+          "following_count": 96,
+          "like_count": 1335,
+          "listed_count": 1,
+          "media_count": 85,
+          "tweet_count": 838
+        },
+        "url": "",
+        "username": "MIMIsama_8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

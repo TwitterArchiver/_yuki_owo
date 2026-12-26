@@ -1,0 +1,427 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130566761246597120"
+      ],
+      "media_source_tweet_id": [
+        "2130566767235973496"
+      ]
+    },
+    "author_id": "1957509667787325440",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974596706635776",
+          "name": "Retail industry"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597570732032",
+          "name": "Multi-Purpose Department - Retail"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "Don Quixote (ドン・キホーテ)",
+          "id": "1038147907264765954",
+          "name": "Don Quixote (ドン・キホーテ)"
+        }
+      }
+    ],
+    "conversation_id": "2130872414242554040",
+    "created_at": "2026-12-10T03:49:07.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T04:49:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130872414242554040"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1649352789544534016",
+          "start": 3,
+          "username": "4kill_n"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Kmy3cO3iwp",
+          "end": 53,
+          "expanded_url": "https://x.com/4kill_n/status/2130566767235973496/photo/1",
+          "media_key": "3_2130566761246597120",
+          "start": 30,
+          "url": "https://t.co/Kmy3cO3iwp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130872414242554040",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130566761246597120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 46
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130566767235973496",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @4kill_n: 昼はドンキ店員、夜はコンカフェ嬢 https://t.co/Kmy3cO3iwp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2130566761246597120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZFLLl5boAAhLkJ.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130566761309450240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZFLLmIasAAHBfC.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130566761246597120"
+          ],
+          "media_source_tweet_id": [
+            "2130566767235973496"
+          ]
+        },
+        "author_id": "1957509667787325440",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596706635776",
+              "name": "Retail industry"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597570732032",
+              "name": "Multi-Purpose Department - Retail"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Don Quixote (ドン・キホーテ)",
+              "id": "1038147907264765954",
+              "name": "Don Quixote (ドン・キホーテ)"
+            }
+          }
+        ],
+        "conversation_id": "2130872414242554040",
+        "created_at": "2026-12-10T03:49:07.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T04:49:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130872414242554040"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1649352789544534016",
+              "start": 3,
+              "username": "4kill_n"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Kmy3cO3iwp",
+              "end": 53,
+              "expanded_url": "https://x.com/4kill_n/status/2130566767235973496/photo/1",
+              "media_key": "3_2130566761246597120",
+              "start": 30,
+              "url": "https://t.co/Kmy3cO3iwp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130872414242554040",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130566761246597120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 46
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130566767235973496",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @4kill_n: 昼はドンキ店員、夜はコンカフェ嬢 https://t.co/Kmy3cO3iwp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130566761246597120",
+            "3_2130566761309450240"
+          ]
+        },
+        "author_id": "1649352789544534016",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596706635776",
+              "name": "Retail industry"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597570732032",
+              "name": "Multi-Purpose Department - Retail"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Don Quixote (ドン・キホーテ)",
+              "id": "1038147907264765954",
+              "name": "Don Quixote (ドン・キホーテ)"
+            }
+          }
+        ],
+        "conversation_id": "2130566767235973496",
+        "created_at": "2026-12-09T07:34:35.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T08:34:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130566767235973496"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Kmy3cO3iwp",
+              "end": 40,
+              "expanded_url": "https://x.com/4kill_n/status/2130566767235973496/photo/1",
+              "media_key": "3_2130566761246597120",
+              "start": 17,
+              "url": "https://t.co/Kmy3cO3iwp"
+            },
+            {
+              "display_url": "pic.x.com/Kmy3cO3iwp",
+              "end": 40,
+              "expanded_url": "https://x.com/4kill_n/status/2130566767235973496/photo/2",
+              "media_key": "3_2130566761309450240",
+              "start": 17,
+              "url": "https://t.co/Kmy3cO3iwp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130566767235973496",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130566761246597120"
+          },
+          {
+            "media_key": "3_2130566761309450240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 78,
+          "impression_count": 21590,
+          "like_count": 1558,
+          "quote_count": 4,
+          "reply_count": 0,
+          "retweet_count": 46
+        },
+        "reply_settings": "everyone",
+        "text": "昼はドンキ店員、夜はコンカフェ嬢 https://t.co/Kmy3cO3iwp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "可以叫我七七\nOD/穿孔/BPD/多意识体/同类互fo\n购买白菜价电子烟私我\n漏fo私我",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2130872414242554040",
+        "name": "一千零一次你慘死在我夢里",
+        "pinned_tweet_id": "2129155039772160358",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1215,
+          "following_count": 767,
+          "like_count": 3903,
+          "listed_count": 0,
+          "media_count": 196,
+          "tweet_count": 2391
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-21T10:02:12.000Z",
+        "description": "あえるらしい @44jester",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 7,
+                "username": "44jester"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/7f0defd1-1b7c-…",
+                "end": 23,
+                "expanded_url": "https://lit.link/7f0defd1-1b7c-4ac3-966e-81088cb6c37a",
+                "start": 0,
+                "url": "https://t.co/oQFxHJivpL"
+              }
+            ]
+          }
+        },
+        "id": "1649352789544534016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130579139140956540",
+        "name": "⁴𝔨𝔦𝔩𝔩",
+        "pinned_tweet_id": "2008491992549126609",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649352789544534016/1765982874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2017252273949458432/13hmKH95_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8659,
+          "following_count": 0,
+          "like_count": 7033,
+          "listed_count": 24,
+          "media_count": 430,
+          "tweet_count": 993
+        },
+        "url": "https://t.co/oQFxHJivpL",
+        "username": "4kill_n",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

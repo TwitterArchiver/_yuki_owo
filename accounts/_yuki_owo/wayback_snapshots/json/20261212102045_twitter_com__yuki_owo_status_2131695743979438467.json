@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2131015917832483229",
+    "created_at": "2026-12-12T10:20:45.000Z",
+    "display_text_range": [
+      17,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T11:20:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131695743979438467"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1875564681831837699",
+          "start": 0,
+          "username": "EVERLASTING8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131695743979438467",
+    "in_reply_to_user_id": "1875564681831837699",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131457140015645032",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@EVERLASTING8964 耶"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2131015917832483229",
+        "created_at": "2026-12-12T10:20:45.000Z",
+        "display_text_range": [
+          17,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T11:20:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131695743979438467"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1875564681831837699",
+              "start": 0,
+              "username": "EVERLASTING8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131695743979438467",
+        "in_reply_to_user_id": "1875564681831837699",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131457140015645032",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EVERLASTING8964 耶"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1875564681831837699",
+        "conversation_id": "2131015917832483229",
+        "created_at": "2026-12-11T18:32:37.000Z",
+        "display_text_range": [
+          11,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T19:32:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131457140015645032"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1957509667787325440",
+              "start": 0,
+              "username": "_yuki_owo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131457140015645032",
+        "in_reply_to_user_id": "1957509667787325440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131015917832483229",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_yuki_owo 我去是老资历"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "可以叫我七七\nOD/穿孔/BPD/多意识体/同类互fo\n购买白菜价电子烟/互fo/聊天都可以私我\n宝贝@fancknit",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 51,
+                "username": "fancknit"
+              }
+            ]
+          }
+        },
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2131695743979438467",
+        "name": "一千零一次你慘死在我夢里",
+        "pinned_tweet_id": "2131015917832483229",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1796918932",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131058466441822208/4HrHriOr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1260,
+          "following_count": 773,
+          "like_count": 3911,
+          "listed_count": 0,
+          "media_count": 200,
+          "tweet_count": 2417
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-04T15:27:39.000Z",
+        "description": "",
+        "id": "1875564681831837699",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131560997857153074",
+        "name": "花花花花花盆",
+        "pinned_tweet_id": "1894636672341742025",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1875564681831837699/1736855700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1875564759921442817/IZ1f_hVy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15,
+          "following_count": 133,
+          "like_count": 5301,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 77
+        },
+        "url": "",
+        "username": "EVERLASTING8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

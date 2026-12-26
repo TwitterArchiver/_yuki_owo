@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "conversation_id": "2129155039772160358",
+    "created_at": "2026-12-05T10:04:53.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T11:04:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129155039772160358"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2129155039772160358",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我做了一个很长的梦\n梦到你还没有死\n梦到你回来找我了\n梦到你说再也不会丢我一个人在人世间\n和你嬉笑的时候我突然醒来了\n你死去后我如此自甘堕落\n我恨你我真的恨死你了\n凭什么死去凭什么丢下我\n我真希望在梦里永远不要再醒来\n我真希望你的死亡才是噩梦\n醒来后你还在我身旁"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "conversation_id": "2129155039772160358",
+        "created_at": "2026-12-05T10:04:53.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T11:04:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129155039772160358"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129155039772160358",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我做了一个很长的梦\n梦到你还没有死\n梦到你回来找我了\n梦到你说再也不会丢我一个人在人世间\n和你嬉笑的时候我突然醒来了\n你死去后我如此自甘堕落\n我恨你我真的恨死你了\n凭什么死去凭什么丢下我\n我真希望在梦里永远不要再醒来\n我真希望你的死亡才是噩梦\n醒来后你还在我身旁"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "可以叫我七七\n双相/OD/穿孔/多意识体/同类互fo\n漏fo私我",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2129155039772160358",
+        "name": "一千零一次你慘死在我夢里",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1195,
+          "following_count": 753,
+          "like_count": 3881,
+          "listed_count": 0,
+          "media_count": 191,
+          "tweet_count": 2356
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1957509667787325440",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2130270821147172870",
+    "created_at": "2026-12-08T11:58:36.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T12:58:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130270821147172870"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1626209229542666240",
+          "start": 3,
+          "username": "forgetshin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130270821147172870",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 67
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128573654841852353",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @forgetshin: 唉我的抽奖帖被msk制裁违规了，我差点以为号没了。\n总之重开一个700fo抽奖帖！上次我准备抽奖但是受刺激销号跑路了。。这次抽一些神秘物质，只抽互关，由grok来抽奖！邮费自理哦。\n一等奖：棉花糖*1\n二等奖：pcpy*1\n三等奖：pr*3g\n圣…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1957509667787325440",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2130270821147172870",
+        "created_at": "2026-12-08T11:58:36.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T12:58:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130270821147172870"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1626209229542666240",
+              "start": 3,
+              "username": "forgetshin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130270821147172870",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 67
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128573654841852353",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @forgetshin: 唉我的抽奖帖被msk制裁违规了，我差点以为号没了。\n总之重开一个700fo抽奖帖！上次我准备抽奖但是受刺激销号跑路了。。这次抽一些神秘物质，只抽互关，由grok来抽奖！邮费自理哦。\n一等奖：棉花糖*1\n二等奖：pcpy*1\n三等奖：pr*3g\n圣…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1626209229542666240",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2128573654841852353",
+        "created_at": "2026-12-03T19:34:40.000Z",
+        "display_text_range": [
+          0,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T20:34:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128573654841852353"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128573654841852353",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 3501,
+          "like_count": 96,
+          "quote_count": 1,
+          "reply_count": 75,
+          "retweet_count": 67
+        },
+        "reply_settings": "everyone",
+        "text": "唉我的抽奖帖被msk制裁违规了，我差点以为号没了。\n总之重开一个700fo抽奖帖！上次我准备抽奖但是受刺激销号跑路了。。这次抽一些神秘物质，只抽互关，由grok来抽奖！邮费自理哦。\n一等奖：棉花糖*1\n二等奖：pcpy*1\n三等奖：pr*3g\n圣诞节开，就当我是你们的圣诞老人了！\n欢迎互关！期待你们的参与！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "可以叫我七七\n双相/OD/穿孔/多意识体/同类互fo\n购买白菜价电子烟私我\n漏fo私我",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2130270821147172870",
+        "name": "一千零一次你慘死在我夢里",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1204,
+          "following_count": 758,
+          "like_count": 3883,
+          "listed_count": 0,
+          "media_count": 193,
+          "tweet_count": 2370
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-16T13:18:24.000Z",
+        "description": "如果我真的对黏糊糊的叶片还有感情的话，我只会在怀念你的时候爱它们。我知道你在这里某个地方，这对我已经足够了，我还不会不想活下去。这对你够不够？如果你愿意，就把这当作爱的表白。",
+        "id": "1626209229542666240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130155203580330439",
+        "name": "真哥，梦想设了",
+        "pinned_tweet_id": "2128573654841852353",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1626209229542666240/1796480148",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129218120346996736/LeMPhGZQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 796,
+          "following_count": 323,
+          "like_count": 3276,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 1960
+        },
+        "url": "",
+        "username": "forgetshin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

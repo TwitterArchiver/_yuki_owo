@@ -1,0 +1,408 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2128223286337089536"
+      ],
+      "media_source_tweet_id": [
+        "2128223296009474524"
+      ]
+    },
+    "author_id": "1957509667787325440",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2128721350189826304",
+    "created_at": "2026-12-04T05:21:34.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T06:21:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128721350189826304"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1383802029324214277",
+          "start": 3,
+          "username": "garabso"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Krtus2asaz",
+          "end": 72,
+          "expanded_url": "https://x.com/_l3xapro/status/2128223296009474524/video/1",
+          "media_key": "13_2128223286337089536",
+          "start": 49,
+          "url": "https://t.co/Krtus2asaz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128721350189826304",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2128223286337089536"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2462
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128507836493889963",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @garabso: a sensação de ser eu e me apaixonar https://t.co/Krtus2asaz"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 17879,
+        "height": 270,
+        "media_key": "13_2128223286337089536",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128223286337089536/img/Wvyg7u0s1-oak5pw.jpg",
+        "public_metrics": {
+          "view_count": 48140
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128223286337089536/vid/avc1/362x270/LWEV003OpTVzq6Mh.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128223286337089536/pl/lpeGDG0EjLUTqJSa.m3u8?v=cfc"
+          }
+        ],
+        "width": 362
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128223286337089536"
+          ],
+          "media_source_tweet_id": [
+            "2128223296009474524"
+          ]
+        },
+        "author_id": "1957509667787325440",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128721350189826304",
+        "created_at": "2026-12-04T05:21:34.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T06:21:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128721350189826304"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1383802029324214277",
+              "start": 3,
+              "username": "garabso"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Krtus2asaz",
+              "end": 72,
+              "expanded_url": "https://x.com/_l3xapro/status/2128223296009474524/video/1",
+              "media_key": "13_2128223286337089536",
+              "start": 49,
+              "url": "https://t.co/Krtus2asaz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128721350189826304",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2128223286337089536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2462
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128507836493889963",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @garabso: a sensação de ser eu e me apaixonar https://t.co/Krtus2asaz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128223286337089536"
+          ],
+          "media_source_tweet_id": [
+            "2128223296009474524"
+          ]
+        },
+        "author_id": "1383802029324214277",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128507836493889963",
+        "created_at": "2026-12-03T15:13:08.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T16:13:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128507836493889963"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Krtus2asaz",
+              "end": 59,
+              "expanded_url": "https://x.com/_l3xapro/status/2128223296009474524/video/1",
+              "media_key": "13_2128223286337089536",
+              "start": 36,
+              "url": "https://t.co/Krtus2asaz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128507836493889963",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2128223286337089536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 608,
+          "impression_count": 55227,
+          "like_count": 6884,
+          "quote_count": 75,
+          "reply_count": 11,
+          "retweet_count": 2462
+        },
+        "reply_settings": "everyone",
+        "text": "a sensação de ser eu e me apaixonar https://t.co/Krtus2asaz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128223286337089536"
+          ]
+        },
+        "author_id": "1916070857946107906",
+        "conversation_id": "2128223296009474524",
+        "created_at": "2026-12-02T20:22:28.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T21:22:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128223296009474524"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0A33vo7zhw",
+              "end": 60,
+              "expanded_url": "https://x.com/_l3xapro/status/2128223296009474524/video/1",
+              "media_key": "13_2128223286337089536",
+              "start": 37,
+              "url": "https://t.co/0A33vo7zhw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128223296009474524",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2128223286337089536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 321,
+          "impression_count": 88008,
+          "like_count": 2338,
+          "quote_count": 8,
+          "reply_count": 5,
+          "retweet_count": 571
+        },
+        "reply_settings": "everyone",
+        "text": "Everything's falling apart again ^_^ https://t.co/0A33vo7zhw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "可以叫我七七\n双相/OD/穿孔/多意识体/同类互fo\n漏fo私我",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2128721350189826304",
+        "name": "一千零一次你慘死在我夢里",
+        "pinned_tweet_id": "2093631093195063741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1195,
+          "following_count": 753,
+          "like_count": 3882,
+          "listed_count": 0,
+          "media_count": 191,
+          "tweet_count": 2356
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-18T15:18:14.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "garab.so",
+                "end": 23,
+                "expanded_url": "http://garab.so",
+                "start": 0,
+                "url": "https://t.co/eH9SwNkOip"
+              }
+            ]
+          }
+        },
+        "id": "1383802029324214277",
+        "is_identity_verified": false,
+        "location": "garabso",
+        "most_recent_tweet_id": "2128666564467495023",
+        "name": "garabso",
+        "pinned_tweet_id": "2081955178828222648",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1383802029324214277/1742876233",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112626660885319680/H4TVCNs4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 615,
+          "following_count": 727,
+          "like_count": 25101,
+          "listed_count": 3,
+          "media_count": 6476,
+          "tweet_count": 36383
+        },
+        "url": "https://t.co/eH9SwNkOip",
+        "username": "garabso",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131029427907874817"
+      ]
+    },
+    "author_id": "1957509667787325440",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2131029434304221684",
+    "created_at": "2026-12-10T14:13:04.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T15:13:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131029434304221684"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/7UCenNAa6i",
+          "end": 47,
+          "expanded_url": "https://x.com/_yuki_owo/status/2131029434304221684/photo/1",
+          "media_key": "3_2131029427907874817",
+          "start": 24,
+          "url": "https://t.co/7UCenNAa6i"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131029434304221684",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2131029427907874817"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "好肥美。好幸福。刚才还在发病现在瞬间不痛苦了。 https://t.co/7UCenNAa6i"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 687,
+        "media_key": "3_2131029427907874817",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZLv-VhaUAEsMGL.jpg",
+        "width": 914
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131029427907874817"
+          ]
+        },
+        "author_id": "1957509667787325440",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131029434304221684",
+        "created_at": "2026-12-10T14:13:04.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T15:13:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131029434304221684"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7UCenNAa6i",
+              "end": 47,
+              "expanded_url": "https://x.com/_yuki_owo/status/2131029434304221684/photo/1",
+              "media_key": "3_2131029427907874817",
+              "start": 24,
+              "url": "https://t.co/7UCenNAa6i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131029434304221684",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131029427907874817"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好肥美。好幸福。刚才还在发病现在瞬间不痛苦了。 https://t.co/7UCenNAa6i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "可以叫我七七\nOD/穿孔/BPD/多意识体/同类互fo\n购买白菜价电子烟私我\n漏fo私我",
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2131029434304221684",
+        "name": "一千零一次你慘死在我夢里",
+        "pinned_tweet_id": "2131015753378021658",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1794385476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123441482833227776/mn_xLH2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1215,
+          "following_count": 769,
+          "like_count": 3906,
+          "listed_count": 0,
+          "media_count": 199,
+          "tweet_count": 2399
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

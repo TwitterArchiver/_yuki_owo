@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2114285686241071104"
+      ],
+      "media_source_tweet_id": [
+        "2114285715894759498"
+      ]
+    },
+    "author_id": "1957509667787325440",
+    "conversation_id": "2131289948154470615",
+    "created_at": "2026-12-11T07:28:15.000Z",
+    "display_text_range": [
+      0,
+      100
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T08:28:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131289948154470615"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1978128902",
+          "start": 3,
+          "username": "Mcuquerella"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GklYvTvl18",
+          "end": 100,
+          "expanded_url": "https://x.com/Mcuquerella/status/2114285715894759498/video/1",
+          "media_key": "13_2114285686241071104",
+          "start": 77,
+          "url": "https://t.co/GklYvTvl18"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131289948154470615",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2114285686241071104"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 35386
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114285715894759498",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Mcuquerella: Sigue siendo el mejor vídeo sobre adicción que se ha creado https://t.co/GklYvTvl18"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 120100,
+        "height": 348,
+        "media_key": "13_2114285686241071104",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114285686241071104/img/evMZ4VpNqd0heH_Z.jpg",
+        "public_metrics": {
+          "view_count": 13269806
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114285686241071104/vid/avc1/496x270/Vens5j7nDJAIynbv.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114285686241071104/vid/avc1/640x348/kjwWNw00j6dbQcmf.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114285686241071104/pl/C7d-F4Hg2109onGi.m3u8?v=cfc"
+          }
+        ],
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114285686241071104"
+          ],
+          "media_source_tweet_id": [
+            "2114285715894759498"
+          ]
+        },
+        "author_id": "1957509667787325440",
+        "conversation_id": "2131289948154470615",
+        "created_at": "2026-12-11T07:28:15.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T08:28:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131289948154470615"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1978128902",
+              "start": 3,
+              "username": "Mcuquerella"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GklYvTvl18",
+              "end": 100,
+              "expanded_url": "https://x.com/Mcuquerella/status/2114285715894759498/video/1",
+              "media_key": "13_2114285686241071104",
+              "start": 77,
+              "url": "https://t.co/GklYvTvl18"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131289948154470615",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2114285686241071104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 35386
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114285715894759498",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Mcuquerella: Sigue siendo el mejor vídeo sobre adicción que se ha creado https://t.co/GklYvTvl18"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114285686241071104"
+          ]
+        },
+        "author_id": "1978128902",
+        "conversation_id": "2114285715894759498",
+        "created_at": "2026-10-25T09:19:30.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T10:19:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114285715894759498"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GklYvTvl18",
+              "end": 83,
+              "expanded_url": "https://x.com/Mcuquerella/status/2114285715894759498/video/1",
+              "media_key": "13_2114285686241071104",
+              "start": 60,
+              "url": "https://t.co/GklYvTvl18"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114285715894759498",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2114285686241071104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 75494,
+          "impression_count": 25588546,
+          "like_count": 316760,
+          "quote_count": 1786,
+          "reply_count": 857,
+          "retweet_count": 35386
+        },
+        "reply_settings": "everyone",
+        "text": "Sigue siendo el mejor vídeo sobre adicción que se ha creado https://t.co/GklYvTvl18"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T18:27:41.000Z",
+        "description": "可以叫我七七\nOD/穿孔/BPD/多意识体/同类互fo\n购买白菜价电子烟/互fo/聊天都可以私我\n宝贝@fancknit",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 51,
+                "username": "fancknit"
+              }
+            ]
+          }
+        },
+        "id": "1957509667787325440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2131289948154470615",
+        "name": "一千零一次你慘死在我夢里",
+        "pinned_tweet_id": "2131015753378021658",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957509667787325440/1796918932",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131058466441822208/4HrHriOr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1245,
+          "following_count": 772,
+          "like_count": 3911,
+          "listed_count": 0,
+          "media_count": 199,
+          "tweet_count": 2407
+        },
+        "url": "",
+        "username": "_yuki_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-10-21T09:39:30.000Z",
+        "description": "Jefe de análisis del Instituto Español de Economía @ieecorg. Diplomado en Altos Estudios de la Defensa Nacional. Activista de lo Eterno. Ingeniero x2. Inversor.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 51,
+                "username": "ieecorg"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/cuquemar",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/cuquemar",
+                "start": 0,
+                "url": "https://t.co/rdmsPLKQiq"
+              }
+            ]
+          }
+        },
+        "id": "1978128902",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2131276436346405337",
+        "name": "Marcial Cuquerella",
+        "pinned_tweet_id": "1959937654147195116",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1978128902/1793910904",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063900739273932800/VrxC9iJU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 110737,
+          "following_count": 415,
+          "like_count": 40620,
+          "listed_count": 473,
+          "media_count": 3211,
+          "tweet_count": 14781
+        },
+        "url": "https://t.co/rdmsPLKQiq",
+        "username": "Mcuquerella",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
